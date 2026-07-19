@@ -4,11 +4,24 @@ A linkwarden client for alfred.
 
 Requires: Python. Tested on Python3.9+.
 
+## Python Setup
+
+This workflow does not work on macOS system Python because of an issue with openSSL. To fix this, you must install Python from [Python.org](https://www.python.org/downloads/). If you know what you're doing, you can install Python via Homebrew.
+
+To install Python, download the macOS installer and run through the steps. Only download and install this extension after performing this action, or it will not work.
+
+### Fixing After Install
+
+If you installed this extension without installing Python first, the workflow may silently fail. If this happens, open the Alred Preferences, and go to the "Workflows" section. From there, Command-click on the Linkwarden workflow, and select "Open in Finder". In the opened directory, remove the "env" directory that is there.
+
+Once Python has been installed as above, re-run any of the Workflow commands to refresh the environment configuration.
+
 ## Setup 
-1. Set linkwarden API key 
-2. Set instance URL
-3. Optionally change keywords, or set up optional keyword for a specific collection.
-3. After install, please run any command and allow the script some time (>1 min) to install dependancies in the background before it will display results on subsequent uses.
+1. Ensure you have followed the instructions above to install Python
+2. Set linkwarden API key 
+3. Set instance URL
+4. Optionally change keywords, or set up optional keyword for a specific collection.
+5. After install, please run any command and allow the script some time (>1 min) to install dependancies in the background before it will display results on subsequent uses.
 
 ## Usage 
 To display/search all links: `lw {query}`
